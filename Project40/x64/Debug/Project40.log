@@ -1,0 +1,11 @@
+﻿  Source.cpp
+C:\Users\fabri\source\repos\Project40\Project40\Source.cpp(102,2): warning C4996: '_sleep': This function or variable has been superceded by newer library or operating system functionality. Consider using Sleep instead. See online help for details.
+C:\Users\fabri\source\repos\Project40\Project40\Source.cpp(115,16): warning C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+C:\Users\fabri\source\repos\Project40\Project40\Source.cpp(118,13): warning C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+C:\Users\fabri\source\repos\Project40\Project40\Source.cpp(123,3): warning C4996: '_sleep': This function or variable has been superceded by newer library or operating system functionality. Consider using Sleep instead. See online help for details.
+C:\Users\fabri\source\repos\Project40\Project40\Source.cpp(156,2): warning C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
+C:\Users\fabri\source\repos\Project40\Project40\Source.cpp(97,7): warning C4101: 'tecla': variable local sin referencia
+C:\Users\fabri\source\repos\Project40\Project40\Controlador.h(114): warning C4715: 'Controlador::colisionTrebol': no todas las rutas de acceso de control devuelven un valor
+C:\Users\fabri\source\repos\Project40\Project40\Controlador.h(132): warning C4715: 'Controlador::colisionCorazon': no todas las rutas de acceso de control devuelven un valor
+  Source.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
+  Project40.vcxproj -> C:\Users\fabri\source\repos\Project40\x64\Debug\Project40.exe

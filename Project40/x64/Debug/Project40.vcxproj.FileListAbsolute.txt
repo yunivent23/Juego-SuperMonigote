@@ -1,0 +1,2 @@
+C:\Users\fabri\source\repos\Project40\Project40\x64\Debug\Project40.vcxproj.AssemblyReference.cache
+C:\Users\fabri\source\repos\Project40\Project40\x64\Debug\Project40.vcxproj.SuggestedBindingRedirects.cache
